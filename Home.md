@@ -1,3 +1,9 @@
-# Welcome to the hybridx.github.io wiki!
+# Welcome to the hybridx.github.io DesignDoc
 
-A consolidated view for all the projects and/or project ideas
+### Abstract 
+
+### Motivation (Why)
+
+### Screenshot
+
+### Alternatives
