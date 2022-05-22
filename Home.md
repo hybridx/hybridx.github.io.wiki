@@ -1,8 +1,7 @@
 # Welcome to the hybridx.github.io DesignDoc
 
 ## Abstract 
-- Currently there's no particular way of 
-- One stop shop for all projects by @hybridx 
+> Currently there's no particular way of accessing all hybridx projects
 
 ## UI changes
 - Header
